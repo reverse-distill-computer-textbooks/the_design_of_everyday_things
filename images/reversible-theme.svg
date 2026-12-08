@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="250" viewBox="0 0 690 250" role="img" aria-labelledby="title desc">
+<title id="title">Preview, save, and recover a theme</title>
+<desc id="desc">Preview keeps Light as the saved theme and shows Paper in the draft. Save commits Paper with Light available for undo. Discard resets the preview instead. Undo restores Light when no preview is pending.</desc>
+<rect width="690" height="250" rx="18" fill="#f5f7fa"/>
+<g fill="#e5f0fa" stroke="#70869b"><rect x="25" y="78" width="166" height="95" rx="12"/><rect x="262" y="78" width="165" height="95" rx="12"/><rect x="499" y="78" width="166" height="95" rx="12"/></g>
+<g fill="#19364c" font-family="system-ui,sans-serif" font-size="16">
+<text x="29" y="39" font-size="22" font-weight="bold">A preview is not a saved change</text>
+<text x="43" y="111">Saved: Light</text><text x="43" y="146">Preview: Light</text>
+<text x="282" y="111">Saved: Light</text><text x="282" y="146">Preview: Paper</text>
+<text x="519" y="111">Saved: Paper</text><text x="519" y="146">Undo to Light</text>
+<text x="196" y="105" font-size="13">Preview</text><text x="442" y="105" font-size="13">Save</text>
+<text x="163" y="212" font-size="15" fill="#276858">Discard resets preview · Undo restores the previous save</text>
+</g>
+<path d="M195 125H253m-7-5 7 5-7 5M432 125H492m-7-5 7 5-7 5" fill="none" stroke="#276858" stroke-width="2"/>
+</svg>

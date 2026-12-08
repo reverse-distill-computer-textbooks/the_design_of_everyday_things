@@ -1,0 +1,67 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "How to use this guide",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/preface.md",
+    "title": "Preface",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Psychopathology of Everyday Things",
+    "part": "People and artifacts"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · The Psychology of Everyday Actions",
+    "part": "People and artifacts"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Knowledge in the Head and in the World",
+    "part": "People and artifacts"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Knowing What to Do: Constraints, Discoverability, and Feedback",
+    "part": "People and artifacts"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Human Error? No, Bad Design",
+    "part": "People and artifacts"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Design Thinking",
+    "part": "Design in practice"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Design in the World of Business",
+    "part": "Design in practice"
+  },
+  {
+    "file": "chapters/edition-history.md",
+    "title": "What changed from 1988 to 2013?",
+    "part": "Further study"
+  },
+  {
+    "file": "chapters/end-matter.md",
+    "title": "Read the notes and references",
+    "part": "Further study"
+  },
+  {
+    "file": "chapters/lab-recovery.md",
+    "title": "Lab: Make an edit recoverable",
+    "part": "Runnable labs"
+  },
+  {
+    "file": "chapters/lab-mapping.md",
+    "title": "Lab: Measure a keyboard mapping",
+    "part": "Runnable labs"
+  }
+]
